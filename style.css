@@ -1,0 +1,78 @@
+body {
+  font-family: Arial;
+  background: #f4f6f9;
+  margin: 0;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.banner {
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.controls {
+  margin: 20px;
+}
+
+button {
+  padding: 8px 15px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+.main {
+  display: flex;
+  gap: 20px;
+}
+
+.calendar {
+  flex: 2;
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 5px;
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.day {
+  padding: 15px;
+  border: 1px solid #ddd;
+  cursor: pointer;
+}
+
+.day:hover {
+  background: #eee;
+}
+
+.holiday {
+  background: #e74c3c;
+  color: white;
+  font-weight: bold;
+}
+
+.today {
+  border: 2px solid #3498db;
+}
+
+.sidebar {
+  flex: 1;
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.sidebar li {
+  margin: 5px 0;
+  padding: 5px;
+  background: #ecf0f1;
+  border-radius: 5px;
+}

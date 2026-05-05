@@ -1,0 +1,15 @@
+INSERT INTO holidays (day, date, occasion) VALUES
+('Thursday','2026-01-01','New Year''s Day'),
+('Thursday','2026-01-15','George Price Day'),
+('Monday','2026-03-09','National Heroes and Benefactor Day'),
+('Friday','2026-04-03','Good Friday'),
+('Saturday','2026-04-04','Holy Saturday'),
+('Monday','2026-04-06','Easter Monday'),
+('Friday','2026-05-01','Labour Day'),
+('Saturday','2026-08-01','Emancipation Day'),
+('Thursday','2026-09-10','St. George''s Caye Day'),
+('Monday','2026-09-21','Independence Day'),
+('Monday','2026-10-12','Indigenous People''s Resistance Day'),
+('Thursday','2026-11-19','Garifuna Settlement Day'),
+('Friday','2026-12-25','Christmas Day'),
+('Saturday','2026-12-26','Boxing Day');
